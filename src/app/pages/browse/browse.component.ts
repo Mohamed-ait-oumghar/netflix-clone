@@ -1,4 +1,5 @@
-import { Component } from '@angular/core';
+import { Component} from '@angular/core';
+
 
 @Component({
   selector: 'app-browse',
@@ -8,5 +9,6 @@ import { Component } from '@angular/core';
   styleUrl: './browse.component.css'
 })
 export class BrowseComponent {
+
 
 }
