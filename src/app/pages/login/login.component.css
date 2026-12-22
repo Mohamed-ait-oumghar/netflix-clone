@@ -1,0 +1,53 @@
+.header{
+    background-image: linear-gradient(to bottom, rgb(0, 0, 0), rgba(6, 6, 6, 0.07));
+}
+.login-container{
+    display: flex;
+    justify-content: center;
+    margin-top: 300px;
+    margin-left: 550px;
+
+    .login-card{
+        background-color: rgba(0, 0, 0, 0.7);
+        height: 300px;
+        width: 300px;
+        padding: 2rem;
+        border-radius: 0.5rem;
+    }
+    .heading{
+        color: white;
+        font-size: 1.7rem;
+        margin-bottom: 1rem;
+    }
+}
+.form-field{
+    margin-bottom: 1rem;
+    label{
+        display: block;
+        margin-bottom: 0.5rem;
+        color: white;
+    }
+    input{
+        width: 100%;
+        padding: 0.5rem;
+        background-color: rgb(65, 63, 63);
+        border-radius: 0.25rem;
+        border: none;
+        color: white;
+    }
+}
+.action-field{
+    display: flex;
+    justify-content: center;
+    margin-top: 1rem;
+    .login-btn{
+        background-color: red;
+        font-weight: 350px;
+        padding: 8px 12px;
+        width: 100%;
+        border-radius:2px;
+        border: none;
+        color: white;
+        cursor: pointer;
+    }
+}
