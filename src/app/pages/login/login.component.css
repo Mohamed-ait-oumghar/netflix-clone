@@ -1,11 +1,9 @@
-.header{
-    background-image: linear-gradient(to bottom, rgb(0, 0, 0), rgba(6, 6, 6, 0.07));
-}
+
 .login-container{
     display: flex;
     justify-content: center;
-    margin-top: 300px;
-    margin-left: 550px;
+    margin-top: 200px;
+    margin-left: 70px;
 
     .login-card{
         background-color: rgba(0, 0, 0, 0.7);

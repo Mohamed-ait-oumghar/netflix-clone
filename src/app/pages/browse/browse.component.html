@@ -1,1 +1,25 @@
-<p>this is the browse page</p>
+<div class="browse-page">
+    <app-header></app-header>
+    <div class="banner">
+        <img class="banner-img" src="https://images.ctfassets.net/uc0h52j3d9rs/3e6VxNisQGmRN28XqUxo2X/6ef6ba846ae1c635f0db4aa36e928af9/Banner_Option_1.jpeg" alt="">
+        <div class="banner-movie-info">
+            <h4>Movie title</h4>
+            <p>Movie description</p>
+            <div>
+                <button>Watch Trailer</button>
+                <button>More Info</button>
+            </div>
+        </div>
+    </div>
+    <div class="movie-categories">
+        
+        <div class="trending">
+            <app-movie-category [title]="'Trending Now'"></app-movie-category>
+        </div>
+        
+        <div class="release">
+            <app-movie-category [title]="'New Releases'"></app-movie-category>
+        </div>
+        
+    </div>
+</div>
