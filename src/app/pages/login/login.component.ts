@@ -1,5 +1,5 @@
 import { Component, inject } from '@angular/core';
-import { BG_IMG_URL} from '../../constants/config';
+import { BG_IMG_URL } from '../../constants/config';
 import { NgStyle } from '@angular/common';
 import { FormsModule } from '@angular/forms';
 import { LoginService } from '../../services/login.service';
@@ -10,23 +10,22 @@ import { ToastrService } from 'ngx-toastr';
 @Component({
   selector: 'app-login',
   standalone: true,
-  imports: [NgStyle, FormsModule,HeaderComponent],
+  imports: [NgStyle, FormsModule, HeaderComponent],
   templateUrl: './login.component.html',
-  styleUrl: './login.component.css'
+  styleUrl: './login.component.css',
 })
 export class LoginComponent {
-
   bgUrl = BG_IMG_URL;
   email!: string;
   password!: string;
 
   private toastr = inject(ToastrService);
-  loginService=inject(LoginService);
+  loginService = inject(LoginService);
   router = inject(Router);
 
   //If user is already logged in, redirect to browse page
-    ngOnInit() {
-    if(this.loginService.isLoggedIn()){
+  ngOnInit() {
+    if (this.loginService.isLoggedIn()) {
       this.router.navigateByUrl('/browse');
     }
   }
@@ -43,8 +42,4 @@ export class LoginComponent {
     this.router.navigateByUrl('/browse');
     this.toastr.success('Login successful');
   }
-
-
-
-
 }

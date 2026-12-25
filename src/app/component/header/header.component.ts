@@ -6,11 +6,8 @@ import { LOGO_URL } from '../../constants/config';
   standalone: true,
   imports: [],
   templateUrl: './header.component.html',
-  styleUrl: './header.component.css'
+  styleUrl: './header.component.css',
 })
 export class HeaderComponent {
-
-    logoUrl= LOGO_URL;
-  
-
+  logoUrl = LOGO_URL;
 }

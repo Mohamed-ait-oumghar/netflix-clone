@@ -4,21 +4,20 @@ import { BrowseComponent } from './pages/browse/browse.component';
 import { authGuard } from './guards/auth.guard';
 
 export const routes: Routes = [
+  {
+    path: 'login',
+    component: LoginComponent,
+  },
 
-    {
-     path: "login",
-     component: LoginComponent
-    },
+  {
+    // Protect the browse route with the authGuard
+    path: 'browse',
+    component: BrowseComponent,
+    canActivate: [authGuard],
+  },
 
-    {
-        // Protect the browse route with the authGuard
-        path: "browse",
-        component: BrowseComponent,
-        canActivate: [authGuard]
-    },
-
-    {
-        path: "**",
-        redirectTo: "login"
-    }
+  {
+    path: '**',
+    redirectTo: 'login',
+  },
 ];
