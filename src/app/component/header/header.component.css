@@ -1,7 +1,18 @@
 .header{
-    position:fixed;
-    height: 180px;
-    width: 180px;
-    background-image: linear-gradient(to bottom, rgb(0, 0, 0), rgba(6, 6, 6, 0.09));
+    
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    height: 120px;
+    width: 120px;
+    border-radius: 50%;
+    background: linear-gradient(to bottom, rgba(0, 0, 0, 0.8), rgba(6, 6, 6, 0.2));
+    backdrop-filter: blur(6px);
     z-index: 9999;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    box-sizing: border-box;
 }

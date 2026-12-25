@@ -1,21 +1,29 @@
-
-.login-container{
+.login-container {
+    position: relative;
+    z-index: 10; /* Above .bg-layer (1), below .header (9999) */
+    min-height: 100vh;
+    width: 100%;
     display: flex;
+    align-items: center;
     justify-content: center;
-    margin-top: 200px;
-    margin-left: 70px;
+    padding: 1.5rem;
+    box-sizing: border-box;
 
-    .login-card{
+    .login-card {
         background-color: rgba(0, 0, 0, 0.7);
-        height: 300px;
-        width: 300px;
+        backdrop-filter: blur(8px);
+        width: 100%;
+        max-width: 360px; /* Replaces fixed 300px width for small screens */
+        min-height: 300px;
         padding: 2rem;
         border-radius: 0.5rem;
+        box-sizing: border-box;
     }
-    .heading{
-        color: white;
+
+    .heading {
+        color: #ffffff;
         font-size: 1.7rem;
-        margin-bottom: 1rem;
+        margin: 0 0 1rem;
     }
 }
 .form-field{
@@ -48,4 +56,13 @@
         color: white;
         cursor: pointer;
     }
+}
+
+.bg-layer {
+    position: fixed;
+    inset: 0; /* top, right, bottom, left: 0 */
+    z-index: 1; /* Below .header (z-index: 9999) */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
 }
