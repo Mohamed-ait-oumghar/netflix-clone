@@ -6,10 +6,9 @@ import { MovieCardComponent } from '../movie-card/movie-card.component';
   standalone: true,
   imports: [MovieCardComponent],
   templateUrl: './movie-category.component.html',
-  styleUrl: './movie-category.component.css'
+  styleUrl: './movie-category.component.css',
 })
 export class MovieCategoryComponent {
-
   @Input() title = '';
-
+  @Input() movieList: any[] = [];
 }

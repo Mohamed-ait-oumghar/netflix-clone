@@ -1,11 +1,11 @@
-/* From Uiverse.io by adamgiebl */ 
+/* From Uiverse.io by adamgiebl */
 .card {
   width: 190px;
-  height: 262px;
+  height: 280px;
   border-radius: 20px;
   padding: 5px;
   box-shadow: rgba(151, 65, 252, 0.2) 0 15px 30px -5px;
-  background-image: linear-gradient(144deg,#AF40FF, #5B42F3 50%,#00DDEB);
+  background-image: linear-gradient(144deg, #af40ff, #5b42f3 50%, #00ddeb);
 }
 
 .card__content {
@@ -18,6 +18,9 @@ img {
   width: 100%;
   height: 100%;
   border-radius: 15px;
+}
+h4 {
+  text-align: center;
 }
 .description {
   color: white;

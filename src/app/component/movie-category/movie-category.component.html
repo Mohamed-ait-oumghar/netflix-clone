@@ -1,15 +1,8 @@
 <div>
-    <h4 class="category-title">{{ title }}</h4>
-        <div class="movies">
-
-            <app-movie-card></app-movie-card>
-            
-            <app-movie-card></app-movie-card>
-            
-            <app-movie-card></app-movie-card>
-            
-            <app-movie-card></app-movie-card>
-
-
-        </div>
+  <h4 class="category-title">{{ title }}</h4>
+  <div class="movies">
+    @for (movie of movieList; track movie) {
+      <app-movie-card [movie]="movie"></app-movie-card>
+    }
+  </div>
 </div>

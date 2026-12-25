@@ -1,29 +1,8 @@
-       
 <div class="card">
-
-        <div class="card-content">
-
-                <img src="https://occ-0-3279-358.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABYE_zKTi2xiYRTLnUL_5hrO1GmcfcD6P-xtXyu4F4iViCwWa5dPo360y9FDRKBICDKtJQ43gj6jV1Wf8UxqWib0xXM7YzWf5nMCBqxt1zUsnAoRfHorcMc_xKB-PZP7SWLuF.webp?r=4fb" alt="movie image"/>
-                <div class="description">
-                    <p>movie description</p>
-                </div>
-    
-                <!--<img src="https://occ-0-3279-358.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABUn3T_IRxdFQ7v1_5bUCPkPoJRoOKaaCJfV_D4KDaaCkrv59H7WyW_ei5zeI0P4l4SqBn38YA-B9HPtPyfeKd6higKCU4ZANYUkZBA1KC8vPlCkL1euMO3D4Pi7Cv74oqER_.webp?r=0a8" alt="movie image"/>
-                <div class="description">
-                    <p>movie description</p>
-                </div>
-       
-        
-                <img src="https://occ-0-3279-358.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABRsIM0xjmcgApfxbAm-AzQT5keLn7ycEHWeekG2xHbnZp9wvmPgxit0uxrEMBV2cdFJC79gxg7huuw5dtjhLFZloxfPLqs8ZweZ0wXRjmKmvqWti0VhW9jFn_2aPd_SmWFBk.webp?r=5d3" alt="movie image"/>
-                <div class="description">
-                    <p>movie description</p>
-                </div>
-            
-         
-                <img src="https://occ-0-3279-358.1.nflxso.net/dnm/api/v6/HNFRnomk78VMaptsfvNUgeCgI0o/AAAABaGugmk2dDV4UC1pxEd5_xD9AF5gTwQ7Yi5ZKdU34DHa8QLaX8MWButYmAaqH4WG1wakX4fH9I17TtCM7V8gnPLlYL2Ylo35lkE.webp?r=115" alt="movie image"/>
-                <div class="description">
-                    <p>movie description</p>
-                </div>-->
-
-        </div>
+  <div class="card-content">
+    <img [src]="'https://image.tmdb.org/t/p/w500/' + movie.poster_path" />
+    <div class="description">
+      <h4>{{ movie.original_title }}</h4>
+    </div>
+  </div>
 </div>

@@ -1,75 +1,69 @@
-.browse-page{
-    background-color: black;
-    .banner {
-        height: 100vh;
-        width: 100vw;
-        .banner-img{
-            position: absolute;
-            top: 0;
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-        }
-        .banner-movie-info {
-            color: white;
-            position: relative;
-            text-align: center;
-            display: flex;
-            z-index: 9999;
-            flex-direction: column;
-            top: 40%;
-            padding-left: 2rem;
-            padding-bottom: 10rem;
-            
-        }
-
-            .banner-movie-info h4 {
-            font-size: 2.5rem;
-            margin: 0 0 0.75rem;
-            }
-
-            .banner-movie-info p {
-            font-size: 1rem;
-            line-height: 1.5;
-            margin: 0 0 1.25rem;
-            color: #e5e5e5;
-            }
-
-            .banner-movie-info > div {
-            display: flex;
-            gap: 0.75rem;
-            justify-content: center;   /* Change to flex-start if left-aligned */
-            }
-
-            .banner-movie-info button {
-            padding: 0.65rem 1.5rem;
-            border: none;
-            border-radius: 4px;
-            font-weight: 600;
-            cursor: pointer;
-            }
-
-            .banner-movie-info button:first-child {
-            background-color: #ffffff;
-            color: #000000;
-            }
-
-            .banner-movie-info button:last-child {
-            background-color: rgba(109, 109, 110, 0.7);
-            color: #ffffff;
-            }
-
-        
+.browse-page {
+  background-color: black;
+  .banner {
+    height: 100vh;
+    width: 100vw;
+    .banner-img {
+      position: absolute;
+      top: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
     }
+    .banner-movie-info {
+      color: white;
+      position: relative;
+      text-align: center;
+      display: flex;
+      z-index: 9999;
+      flex-direction: column;
+      top: 40%;
+      padding-left: 2rem;
+      padding-bottom: 10rem;
+    }
+
+    .banner-movie-info h4 {
+      font-size: 2.5rem;
+      margin: 0 0 0.75rem;
+    }
+
+    .banner-movie-info p {
+      font-size: 1rem;
+      line-height: 1.5;
+      margin: 0 0 1.25rem;
+      color: #e5e5e5;
+    }
+
+    .banner-movie-info > div {
+      display: flex;
+      gap: 0.75rem;
+      justify-content: center; /* Change to flex-start if left-aligned */
+    }
+
+    .banner-movie-info button {
+      padding: 0.65rem 1.5rem;
+      border: none;
+      border-radius: 4px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .banner-movie-info button:first-child {
+      background-color: #ffffff;
+      color: #000000;
+    }
+
+    .banner-movie-info button:last-child {
+      background-color: rgba(109, 109, 110, 0.7);
+      color: #ffffff;
+    }
+  }
 }
 
-.movie-categories{
+.movie-categories {
+  margin: 0 30px 0 30px;
 
-    margin: 0 30px 0 30px;
-
-    .trending{
-        margin-bottom: 2rem;
-    }
-    
-
+  .trending {
+    margin-bottom: 2rem;
+  }
 }
