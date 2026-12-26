@@ -43,4 +43,14 @@ export class MovieService {
       headers: this.getHeader(),
     });
   }
+
+  getMovieVideos(movieId:number) {
+    const headers = this.getHeader();
+    return this.httpService.get(
+      `https://api.themoviedb.org/3/movie/${movieId}/videos`,
+      {
+        headers: headers,
+      },
+    );
+  }
 }

@@ -1,10 +1,13 @@
-import { Injectable } from '@angular/core';
+import { isPlatformBrowser } from '@angular/common';
+import { inject, Injectable, PLATFORM_ID } from '@angular/core';
 
 @Injectable({
   providedIn: 'root',
 })
 export class LoginService {
   constructor() {}
+
+  private platformId = inject(PLATFORM_ID);
 
   login(email: string, password: string) {
     // Perform login logic here (e.g., API call, authentication)
@@ -17,6 +20,9 @@ export class LoginService {
   isLoggedIn(): boolean {
     // Check if the user is logged in (e.g., check for a valid token)
     // For demonstration purposes, let's assume the user is logged in if a token exists in local storage
-    return !!localStorage.getItem('token');
+    if (!isPlatformBrowser(this.platformId)) {
+    return false;
+  }
+  return Boolean(localStorage.getItem('token'));
   }
 }

@@ -27,7 +27,10 @@ export class BrowseComponent {
     this.movieService.getPopularMovies().subscribe((res: any) => {
       console.log(res);
       this.popularMovies = res.results;
-      this.bannerMovie=this.popularMovies[2];
+      this.bannerMovie=this.popularMovies[0];
+      this.movieService.getMovieVideos(this.bannerMovie.id).subscribe((res)=> {
+        console.log(res);
+      })
     });
 
     this.movieService.getNowPlayingMovies().subscribe((res: any) => {
