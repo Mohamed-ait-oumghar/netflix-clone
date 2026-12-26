@@ -3,6 +3,8 @@
   <div class="movies">
     @for (movie of movieList; track movie) {
       <app-movie-card [movie]="movie"></app-movie-card>
+    }@empty {
+      <p>Loding...</p>
     }
   </div>
 </div>

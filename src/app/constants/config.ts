@@ -7,6 +7,7 @@ export const BG_IMG_URL =
   'https://assets.nflxext.com/ffe/siteui/vlv3/6d1954fc-5144-4cd2-81bf-c6cdbc54bd14/web/MA-en-20261214-TRIFECTA-perspective_423baa75-5031-48c4-ac45-8ad05e0223bf_small.jpg';
 
 export const tmdbConfig = {
+  imagePath: 'https://image.tmdb.org/t/p/w500/',
   apiKey: 'be196cd86d979cefadd561b937942da1',
   accessToken:
     'eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiJiZTE5NmNkODZkOTc5Y2VmYWRkNTYxYjkzNzk0MmRhMSIsIm5iZiI6MTc5ODIyMjM5MC45NjUsInN1YiI6IjZiMmViMjM2OWYwODM2ZTdhNjExZjUyNSIsInNjb3BlcyI6WyJhcGlfcmVhZCJdLCJ2ZXJzaW9uIjoxfQ.Jx5kZYR5M0ouWWz012956kczZ7H6lIZmTXm9qpvz7Q8',

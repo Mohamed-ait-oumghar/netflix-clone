@@ -1,4 +1,6 @@
 import { Component, Input } from '@angular/core';
+import { Movies } from '../../types/movies';
+import { tmdbConfig } from '../../constants/config';
 
 @Component({
   selector: 'app-movie-card',
@@ -9,6 +11,8 @@ import { Component, Input } from '@angular/core';
 })
 export class MovieCardComponent {
 
-  @Input() movie :any= {};
+  @Input() movie! :Movies;
+  tmdbConfig=tmdbConfig;
+
 
 }

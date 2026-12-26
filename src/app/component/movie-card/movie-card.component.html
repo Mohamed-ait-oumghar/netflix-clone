@@ -1,6 +1,6 @@
 <div class="card">
   <div class="card-content">
-    <img [src]="'https://image.tmdb.org/t/p/w500/' + movie.poster_path" />
+    <img [src]="tmdbConfig.imagePath + movie.poster_path" />
     <div class="description">
       <h4>{{ movie.original_title }}</h4>
     </div>

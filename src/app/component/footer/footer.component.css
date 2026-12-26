@@ -1,0 +1,116 @@
+:host {
+  display: block;
+  width: 100%;
+  position: relative;
+  z-index: 10;
+  margin-top: auto;
+}
+
+.footer-wave {
+  background-color: rgba(0, 0, 0, 0.78);
+  backdrop-filter: blur(6px);
+  color: #737373;
+  border-top: 1px solid rgba(255, 255, 255, 0.15);
+  padding: 40px 24px 32px;
+  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  font-size: 13px;
+  line-height: 1.6;
+  box-sizing: border-box;
+}
+
+.footer-wave *,
+.footer-wave *::before,
+.footer-wave *::after {
+  box-sizing: border-box;
+}
+
+.footer-wave .container {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.footer-wave__main-grid {
+  display: grid;
+  grid-template-columns: 1.6fr repeat(3, 1fr);
+  gap: 32px;
+  margin-bottom: 28px;
+}
+
+.footer-wave__main-grid > * {
+  min-width: 0;
+}
+
+.footer-wave__heading {
+  color: #b3b3b3;
+  font-size: 14px;
+  font-weight: 600;
+  margin: 0 0 14px;
+}
+
+.footer-wave__about p {
+  margin: 0;
+  color: #737373;
+  max-width: 300px;
+}
+
+.footer-wave__links ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-wave__links li {
+  margin-bottom: 10px;
+}
+
+.footer-wave__links a {
+  display: inline-block;
+  color: #737373;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+  transition: color 0.2s ease;
+}
+
+.footer-wave__links a:hover,
+.footer-wave__links a:focus-visible {
+  color: #ffffff;
+  text-decoration: underline;
+  text-decoration-color: #e50914;
+  text-underline-offset: 4px;
+  outline: none;
+}
+
+.footer-wave__bottom {
+  border-top: 1px solid #222222;
+  padding-top: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.footer-wave__copyright {
+  margin: 0;
+  font-size: 12px;
+  color: #737373;
+}
+
+/* Mobile: Solid black background just like Netflix's mobile login */
+@media (max-width: 740px) {
+  .footer-wave {
+    background-color: #000000;
+    backdrop-filter: none;
+    border-top: 1px solid #333333;
+    padding: 32px 20px 28px;
+  }
+
+  .footer-wave__main-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px 16px;
+  }
+
+  .footer-wave__about {
+    grid-column: 1 / -1;
+  }
+}

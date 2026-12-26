@@ -6,11 +6,12 @@ import { LoginService } from '../../services/login.service';
 import { Router } from '@angular/router';
 import { HeaderComponent } from '../../component/header/header.component';
 import { ToastrService } from 'ngx-toastr';
+import { FooterComponent } from '../../component/footer/footer.component';
 
 @Component({
   selector: 'app-login',
   standalone: true,
-  imports: [NgStyle, FormsModule, HeaderComponent],
+  imports: [NgStyle, FormsModule, HeaderComponent, FooterComponent],
   templateUrl: './login.component.html',
   styleUrl: './login.component.css',
 })

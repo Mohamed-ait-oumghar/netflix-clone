@@ -3,12 +3,12 @@
   <div class="banner">
     <img
       class="banner-img"
-      src="https://images.ctfassets.net/uc0h52j3d9rs/3e6VxNisQGmRN28XqUxo2X/6ef6ba846ae1c635f0db4aa36e928af9/Banner_Option_1.jpeg"
-      alt=""
+      [src]="tmdbConfig.imagePath + bannerMovie.poster_path"
+      alt="banner image"
     />
     <div class="banner-movie-info">
-      <h4>Movie title</h4>
-      <p>Movie description</p>
+      <h4>{{bannerMovie.original_title}}</h4>
+      <p>{{bannerMovie.overview}}</p>
       <div>
         <button>Watch Trailer</button>
         <button>More Info</button>
@@ -46,3 +46,4 @@
     </div>
   </div>
 </div>
+<app-footer></app-footer>
